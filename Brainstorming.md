@@ -1,6 +1,4 @@
-# Brainstorming
-
-## Goals
+# Goals
 
 - [ ] A user builds portals out of common Minecraft blocks
 - [ ] A user can use an object that has been augmented with a portal enchantment

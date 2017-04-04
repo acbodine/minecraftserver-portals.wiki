@@ -1,1 +1,7 @@
-# Portal Enchantments
+# Random Enchantments
+
+TODO
+
+# Master Enchantments
+
+TODO

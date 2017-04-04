@@ -37,3 +37,11 @@ TODO: Add some examples of useful applications of the `Chain Portal`
   alt="Master Portal Drawing"
   src="https://docs.google.com/drawings/d/1T3Ja5D_g-hLo062nQzvSw5NLndg8-M7bVsNAGsabemg/pub?w=480&amp;h=360"
 />
+
+### By far the most resource intensive, but how does the power to go anywhere sound?
+
+Master portals allow a user to choose which of all the existing portals they want
+to access. It's admin level privileges to the dynamic portal network.
+
+> Hint: there are other goodies with the Master portal you should discover, like
+> rerouting portals.

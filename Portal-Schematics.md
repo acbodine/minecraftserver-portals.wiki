@@ -5,9 +5,17 @@
   src="https://docs.google.com/drawings/d/1tGrcHEOKq4Hu28w-w6IG3g0XYqYO3skxKznbGgk-Cpo/pub?w=480&amp;h=360"
 />
 
-This is obviously the simplest portal to construct. Random portals might be
-useful for say.. sending treasure hunters on wild chases, or exploring reaches
-of Minecraft you never had the time to before.
+### These are simplest portal to construct, and they are a quick way to see the world!
+
+Random portals are all linked to each other, meaning if you walk through one
+you will randomly walk through to the other side of a separate random portal
+throughout the Overworld.
+
+> Note: portals mod will generate a sparse number of random portals during world
+> creation.
+
+> Note: if the total random portal count is ever 1, the portal will basically
+> turn you around.
 
 ## Chain Portal
 
@@ -15,6 +23,13 @@ of Minecraft you never had the time to before.
   alt="Chain Portal Drawing"
   src="https://docs.google.com/drawings/d/1zsTFZPyuuLhRBbBUzQlw0Av0eFNgQwJurgQULrj1JHA/pub?w=480&amp;h=360"
 />
+
+### These require a bit more iron, but are useful especially for resource gathering.
+
+Chain portals are bi-directional linked chains. You have to follow the chain through,
+or retrace your footsteps in order to easily return back from whence you started.
+
+TODO: Add some examples of useful applications of the `Chain Portal`
 
 ## Master Portal
 

@@ -1,7 +1,7 @@
-# Random Enchantments
+## Random Enchantments
 
 TODO
 
-# Master Enchantments
+## Master Enchantments
 
 TODO

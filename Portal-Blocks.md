@@ -5,16 +5,16 @@
 
 ## Interact
 
-### Random
+#### Random
 
 TODO: right click to activate, then simply walk through. Only activates once.
 
-### Chain
+#### Chain
 
 TODO: right click to activate, they always point back to the last one made.
 
 TODO: how to allow user to close a chain, and start a new one?
 
-### Master
+#### Master
 
 TODO: right click to activate portal network map and make selection.

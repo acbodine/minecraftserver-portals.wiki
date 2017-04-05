@@ -1,4 +1,4 @@
-> Note: All of the following portal schematics require a [Portal Block]()
+> Note: All of the following portal schematics require a [Portal Block](https://github.com/acbodine/minecraftserver-portals/wiki/Portal-Block)
 
 ## Random Portal
 

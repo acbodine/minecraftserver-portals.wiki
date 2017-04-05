@@ -1,3 +1,5 @@
+> Note: All of the following portal schematics require a [Portal Block]()
+
 ## Random Portal
 
 <img
